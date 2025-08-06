@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReportIt - Smart City Issue Reporting</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <div class="nav-left">
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="menu-dropdown" id="menuDropdown">
+                <a href="#" onclick="showOverallProblems()">Overall Problems</a>
+                <a href="#" onclick="showCityMap()">City Map</a>
+                <a href="#" onclick="showZones()">Zones</a>
+                <a href="#" onclick="showAboutUs()">About Us</a>
+                <a href="chat.html">Chat with AI</a>
+                <a href="signin.html">Login</a>
+            </div>
+        </div>
+        <div class="nav-right">
+            <button class="nav-btn secondary" onclick="window.location.href='signup.html'">Sign Up</button>
+            <button class="nav-btn primary" onclick="window.location.href='signin.html'">Sign In</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">ReportIt</h1>
+            <p class="hero-subtitle">Your Smart Way to Report and Resolve City Issues</p>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section class="dashboard-section">
+            <!-- Chat with AI Mini Bar -->
+            <div class="ai-chat-mini" onclick="window.location.href='chat.html'">
+                <i class="fas fa-robot"></i>
+                <span>Chat with AI Assistant</span>
+                <i class="fas fa-arrow-right"></i>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <div class="chart-container">
+                    <h3>Complaint Status Overview</h3>
+                    <canvas id="statusChart"></canvas>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="legend-color pending"></span>
+                            <span>Pending - Newly submitted complaints awaiting review</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color in-process"></span>
+                            <span>In-Process - Complaints being actively addressed</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color verified"></span>
+                            <span>Verified - Complaints confirmed by officials</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color completed"></span>
+                            <span>Completed - Issues successfully resolved</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Raise Complaint Button -->
+            <button class="raise-complaint-btn" onclick="window.location.href='domains.html'">
+                <i class="fas fa-plus"></i>
+                Raise a Complaint
+            </button>
+        </section>
+
+        <!-- Overall Problems Section -->
+        <section class="problems-section">
+            <h2>Overall Problems</h2>
+            <div class="problems-container" id="problemsContainer">
+                <!-- Sample complaints will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 ReportIt. Making cities better, one report at a time.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/firebase-config.js"></script>
+</body>
+</html>

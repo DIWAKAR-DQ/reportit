@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Domain - ReportIt</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/domains.css">
+</head>
+<body>
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-left">
+            <button class="back-btn" onclick="window.location.href='index.html'">
+                <i class="fas fa-arrow-left"></i>
+                Back to Home
+            </button>
+        </div>
+        <div class="nav-center">
+            <h1>ReportIt</h1>
+        </div>
+        <div class="nav-right">
+            <button class="nav-btn" onclick="window.location.href='chat.html'">
+                <i class="fas fa-robot"></i>
+                AI Help
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header Section -->
+        <section class="header-section">
+            <h1 class="page-title">Select Your Issue Domain</h1>
+            <p class="page-subtitle">Choose the category that best describes your complaint</p>
+        </section>
+
+        <!-- Domains Grid -->
+        <section class="domains-section">
+            <div class="domains-grid">
+                <!-- Water Leakage -->
+                <div class="domain-card" onclick="selectDomain('water-leakage')">
+                    <div class="domain-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3 class="domain-title">Water Leakage</h3>
+                    <p class="domain-description">Broken pipes, water wastage, flooding issues</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 23 Active</span>
+                    </div>
+                </div>
+
+                <!-- Street Light Issues -->
+                <div class="domain-card" onclick="selectDomain('street-light')">
+                    <div class="domain-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="domain-title">Street Light Issues</h3>
+                    <p class="domain-description">Broken lights, flickering, darkness concerns</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 18 Active</span>
+                    </div>
+                </div>
+
+                <!-- Road Damage -->
+                <div class="domain-card" onclick="selectDomain('road-damage')">
+                    <div class="domain-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3 class="domain-title">Road Damage</h3>
+                    <p class="domain-description">Potholes, cracks, damaged pavements</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 31 Active</span>
+                    </div>
+                </div>
+
+                <!-- Animals Scattering -->
+                <div class="domain-card" onclick="selectDomain('animals')">
+                    <div class="domain-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3 class="domain-title">Animals Scattering</h3>
+                    <p class="domain-description">Stray animals, wildlife disturbances</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 12 Active</span>
+                    </div>
+                </div>
+
+                <!-- Parking Issues -->
+                <div class="domain-card" onclick="selectDomain('parking')">
+                    <div class="domain-icon">
+                        <i class="fas fa-parking"></i>
+                    </div>
+                    <h3 class="domain-title">Parking Issues</h3>
+                    <p class="domain-description">Illegal parking, blocked access, violations</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 15 Active</span>
+                    </div>
+                </div>
+
+                <!-- Garbage Issues -->
+                <div class="domain-card" onclick="selectDomain('garbage')">
+                    <div class="domain-icon">
+                        <i class="fas fa-trash"></i>
+                    </div>
+                    <h3 class="domain-title">Garbage Issues</h3>
+                    <p class="domain-description">Waste collection, overflowing bins, littering</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 27 Active</span>
+                    </div>
+                </div>
+
+                <!-- Construction Issues -->
+                <div class="domain-card" onclick="selectDomain('construction')">
+                    <div class="domain-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3 class="domain-title">Construction Issues</h3>
+                    <p class="domain-description">Noise, dust, blocked roads, safety concerns</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 9 Active</span>
+                    </div>
+                </div>
+
+                <!-- Electric Issues -->
+                <div class="domain-card" onclick="selectDomain('electric')">
+                    <div class="domain-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="domain-title">Electric Issues</h3>
+                    <p class="domain-description">Power outages, exposed wires, electrical hazards</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 14 Active</span>
+                    </div>
+                </div>
+
+                <!-- General Domain -->
+                <div class="domain-card general-domain" onclick="selectDomain('general')">
+                    <div class="domain-icon">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </div>
+                    <h3 class="domain-title">General Issues</h3>
+                    <p class="domain-description">Other city-related problems not listed above</p>
+                    <div class="domain-stats">
+                        <span><i class="fas fa-exclamation-circle"></i> 8 Active</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stats Section -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">157</div>
+                    <div class="stat-label">Total Active Issues</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">89</div>
+                    <div class="stat-label">Resolved This Month</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2.3</div>
+                    <div class="stat-label">Avg Response Days</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 ReportIt. Making cities better, one report at a time.</p>
+    </footer>
+
+    <script src="scripts/domains.js"></script>
+</body>
+</html>

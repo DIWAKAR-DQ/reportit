@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - ReportIt</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>Welcome Back</h1>
+                <p>Sign in to your ReportIt account</p>
+            </div>
+            
+            <div class="auth-tabs">
+                <button class="tab-btn active" onclick="switchTab('user')">User Login</button>
+                <button class="tab-btn" onclick="switchTab('official')">Official Login</button>
+            </div>
+            
+            <!-- User Login Form -->
+            <form class="auth-form" id="userLoginForm">
+                <div class="form-group">
+                    <label for="userEmail">Email Address</label>
+                    <input type="email" id="userEmail" name="email" required>
+                    <i class="fas fa-envelope input-icon"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="userPassword">Password</label>
+                    <input type="password" id="userPassword" name="password" required>
+                    <i class="fas fa-lock input-icon"></i>
+                    <button type="button" class="password-toggle" onclick="togglePassword('userPassword')">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <label for="rememberMe">Remember me</label>
+                </div>
+                
+                <button type="submit" class="auth-btn primary">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Sign In
+                </button>
+            </form>
+            
+            <!-- Official Login Form -->
+            <form class="auth-form" id="officialLoginForm" style="display: none;">
+                <div class="form-group">
+                    <label for="officialEmail">Official Email</label>
+                    <input type="email" id="officialEmail" name="email" required>
+                    <i class="fas fa-envelope input-icon"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="officialCode">Unique Official Code</label>
+                    <input type="text" id="officialCode" name="officialCode" required placeholder="Enter your official access code">
+                    <i class="fas fa-key input-icon"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="officialPassword">Password</label>
+                    <input type="password" id="officialPassword" name="password" required>
+                    <i class="fas fa-lock input-icon"></i>
+                    <button type="button" class="password-toggle" onclick="togglePassword('officialPassword')">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                
+                <button type="submit" class="auth-btn primary">
+                    <i class="fas fa-shield-alt"></i>
+                    Official Sign In
+                </button>
+            </form>
+            
+            <div class="auth-divider">
+                <span>or</span>
+            </div>
+            
+            <div class="social-auth">
+                <button class="social-btn google" onclick="signInWithGoogle()">
+                    <i class="fab fa-google"></i>
+                    Sign in with Google
+                </button>
+            </div>
+            
+            <div class="auth-footer">
+                <p><a href="#" class="link" onclick="forgotPassword()">Forgot Password?</a></p>
+                <p>Don't have an account? <a href="signup.html" class="link">Sign Up</a></p>
+                <p><a href="index.html" class="link">← Back to Home</a></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="scripts/auth.js"></script>
+    <script src="scripts/firebase-config.js"></script>
+</body>
+</html>
